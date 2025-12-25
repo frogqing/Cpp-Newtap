@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "C++ 知识点复习",
+  "version": "1.0",
+  "description": "在新标签页随机显示 C++ 复习卡片",
+  "permissions": [
+    "storage"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "128": "icon.png" 
+  }
+}
